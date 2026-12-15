@@ -84,10 +84,10 @@ FreePicker stores its own data (`freepicker_bone_sets` / `freepicker_sets`) and 
 * **Export / Import**: Save or load layouts (including positions, sizes, shapes, rotations, colors, rig controls, and background image settings) with **Replace** or **Append** options and fuzzy name matching.
 
 
-## Support & Donate (USDT)
+## ❤️ Support & Donate (USDT) ❤️
 
 If FreePicker helps your animation or rigging workflow and you'd like to support further development, donations via **USDT** are greatly appreciated!
-
+🪙🪙🪙🪙🪙🪙🪙🪙🪙🪙
 * **USDT (ERC20)**: `0x2d4B195A16158A53f3362b5e4D9f06Ba1286b16F`
 * **USDT (OPBNB)**: `0xb26dcdade4cb58d454b1c9418f93698af5eb2ad8`
 
